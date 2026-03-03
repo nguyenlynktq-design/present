@@ -1,0 +1,7 @@
+{
+  "name": "Remix: dofospeak",
+  "description": "Ứng dụng luyện nói Tiếng Anh cùng cô giáo Ms Ly, tạo hình ảnh minh họa và xuất giấy chứng nhận cho trẻ em.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
